@@ -127,6 +127,7 @@ h2 .pill { font-size: 1.05rem; padding: 7px 20px; }
 .pub { display: grid; grid-template-columns: 70px 1fr; gap: 18px; }
 .pub h3 { margin-top: 0; }
 .pub-year { font-weight: 800; color: var(--accent); font-size: 1.15rem; }
+.links { margin: 10px 0 0; font-size: .9rem; font-weight: 600; }
 .authors { color: var(--muted); font-size: .93rem; margin: 0; }
 
 .contact { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center; }
