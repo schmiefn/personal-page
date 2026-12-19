@@ -26,7 +26,7 @@ Inline formatting in text fields: `**bold**`, `*italic*`, `[text](https://…)`;
 Keep the JSON valid (commas, double quotes); check with https://jsonlint.com if the page shows an error.
 
 ## Language
-The EN/DE switch in the header remembers the choice. Default is the browser language; `?lang=de` or `?lang=en` forces one.
+The EN/DE switch in the header remembers the choice. Default is English; `?lang=de` or `?lang=en` forces one.
 
 ## Deploy
 1. Create a GitHub repo named `<username>.github.io` (or any name).

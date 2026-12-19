@@ -188,7 +188,7 @@
       var s = localStorage.getItem('lang');
       if (LANGS.indexOf(s) > -1) return s;
     } catch (e) {}
-    return (navigator.language || 'en').slice(0, 2) === 'de' ? 'de' : 'en';
+    return 'en'; // English is the default
   }
 
   /* ---------- theme ---------- */

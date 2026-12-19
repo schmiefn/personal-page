@@ -39,7 +39,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 /* Nav */
 .nav-wrap { position: sticky; top: 0; z-index: 10; padding: 14px 16px; }
 .nav {
-  max-width: 880px; margin: 0 auto;
+  max-width: 1180px; margin: 0 auto;
   display: flex; align-items: center; gap: 18px;
   padding: 8px 12px 8px 18px;
   background: color-mix(in srgb, var(--surface) 80%, transparent);
@@ -76,7 +76,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .icon-btn:hover { background: var(--accent-soft); }
 
 /* Layout */
-main { max-width: 880px; margin: 0 auto; padding: 0 20px 40px; }
+main { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; }
 section { padding: 48px 0 8px; }
 h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); line-height: 1.15; margin: 16px 0; letter-spacing: -.02em; }
 h2 { margin: 0 0 22px; font-size: 1rem; }
@@ -87,7 +87,7 @@ code { background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; }
   background: linear-gradient(120deg, var(--accent), var(--accent-2));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.lead { font-size: 1.12rem; color: var(--muted); max-width: 54ch; }
+.lead { font-size: 1.12rem; color: var(--muted); max-width: 60ch; }
 .muted { color: var(--muted); font-size: .92rem; margin-top: 16px; }
 
 /* Pills / labels */
@@ -173,3 +173,22 @@ footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 36
   .pub-thumb { float: none; width: 100%; max-width: 100%; margin: 4px 0 12px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* Wide screens: use the horizontal space */
+@media (min-width: 1000px) {
+  main { padding: 0 40px 60px; }
+  section { padding-top: 64px; }
+  .hero { gap: 80px; padding-top: 80px; }
+  .hero h1 { font-size: 3.6rem; }
+  .lead { font-size: 1.25rem; }
+  .photo-placeholder, .hero-photo img { width: 320px; height: 320px; font-size: 5.5rem; }
+  .card { padding: 32px 38px; }
+  #about .card { font-size: 1.08rem; column-count: 2; column-gap: 48px; }
+  #about .card p { break-inside: avoid; }
+  .pub { grid-template-columns: 90px 1fr; gap: 28px; }
+  .pub-thumb { width: 420px; max-width: 45%; margin-left: 32px; }
+  .pub h3 { font-size: 1.25rem; }
+  .tl { grid-template-columns: 220px 1fr; gap: 32px; }
+  .tl h3 { font-size: 1.2rem; }
+  .bullets { font-size: 1rem; }
+}
