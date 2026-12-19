@@ -221,13 +221,13 @@
           "date": "2026 – today",
           "title": "Computer Graphics",
           "subtitle": "Bachelor · Doctoral Researcher, University of Stuttgart",
-          "text": "Organizing and holding exercises, giving lectures and running exercise sessions."
+          "text": "Co-organizing the course and giving the plenary exercise sessions (German: *Saalübung*)."
         },
         {
           "date": "2025 – today",
           "title": "Real-Time Graphics",
           "subtitle": "Master · Exercise Lead (German: *Übungsleitung*) in 2025, doctoral researcher since 2026",
-          "text": "Organizing the course, creating new teaching material, holding all exercise sessions and giving lectures."
+          "text": "Organizing the course, creating new teaching material and holding all exercise sessions."
         },
         {
           "date": "2022 – 2024",
@@ -272,11 +272,16 @@
           ]
         },
         {
-          "title": "Programming & web",
+          "title": "Skills",
           "tags": [
+            "C++",
             "TypeScript",
             "React",
-            "Three.js"
+            "Three.js",
+            "LaTeX",
+            "NVIDIA Falcor",
+            "Vulkan",
+            "Diligent Engine"
           ]
         },
         {

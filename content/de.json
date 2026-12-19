@@ -223,13 +223,13 @@
           "date": "2026 – heute",
           "title": "Computergrafik",
           "subtitle": "Bachelor · Doktorand, Universität Stuttgart",
-          "text": "Organisation und Durchführung der Übungen, Halten von Vorlesungen und Leitung von Übungsterminen."
+          "text": "Co-Organisation der Veranstaltung und Durchführung der Saalübung."
         },
         {
           "date": "2025 – heute",
           "title": "Real-Time Graphics",
           "subtitle": "Master · Übungsleitung (englisch: *Exercise Lead*) 2025, Doktorand seit 2026",
-          "text": "Organisation der Veranstaltung, Erstellung neuer Lehrmaterialien, Durchführung aller Übungstermine und Halten von Vorlesungen."
+          "text": "Organisation der Veranstaltung, Erstellung neuer Lehrmaterialien und Durchführung aller Übungstermine."
         },
         {
           "date": "2022 – 2024",
@@ -274,11 +274,16 @@
           ]
         },
         {
-          "title": "Programmierung & Web",
+          "title": "Kenntnisse",
           "tags": [
+            "C++",
             "TypeScript",
             "React",
-            "Three.js"
+            "Three.js",
+            "LaTeX",
+            "NVIDIA Falcor",
+            "Vulkan",
+            "Diligent Engine"
           ]
         },
         {
