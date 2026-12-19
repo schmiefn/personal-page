@@ -28,6 +28,9 @@ Inline formatting in text fields: `**bold**`, `*italic*`, `[text](https://…)`;
 **Add a link:** add it to `content/site.json` under `links`, its label under `ui.linkLabels` in both language files, and its key to `hero.links` / the contact `links`.
 Keep the JSON valid (commas, double quotes); check with https://jsonlint.com if the page shows an error.
 
+## Design
+Default: blue look with a fixed sidebar on desktop (`style.css`). A green/editorial backup look is available by adding `?theme=alt` to the URL (`style-alt.css`).
+
 ## Language
 The EN/DE switch in the header remembers the choice. Default is English; `?lang=de` or `?lang=en` forces one.
 

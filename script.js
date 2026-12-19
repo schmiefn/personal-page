@@ -203,6 +203,14 @@
     return 'en'; // English is the default
   }
 
+  /* ---------- optional alternative stylesheet: ?theme=alt ---------- */
+  if (new URLSearchParams(location.search).get('theme') === 'alt') {
+    var alt = document.createElement('link');
+    alt.rel = 'stylesheet';
+    alt.href = 'style-alt.css';
+    document.head.appendChild(alt);
+  }
+
   /* ---------- theme ---------- */
   var saved = null;
   try { saved = localStorage.getItem('theme'); } catch (e) {}

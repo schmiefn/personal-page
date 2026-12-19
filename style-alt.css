@@ -1,0 +1,57 @@
+/* Alternative "green / editorial" look (backup). Loaded on top of style.css via ?theme=alt.
+   The sidebar layout itself lives in style.css; this file only changes colours and styling. */
+
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #1d2733;
+  --muted: #6a7480;
+  --border: #e9e2d6;
+  --accent: #0f766e;
+  --accent-2: #14b8a6;
+  --accent-soft: #e3f3f0;
+  --shadow: none;
+  --radius: 20px;
+}
+[data-theme="dark"] {
+  --bg: #12161a;
+  --surface: #1a2025;
+  --text: #ecebe6;
+  --muted: #98a2ab;
+  --border: #2a3239;
+  --accent: #4fd1c5;
+  --accent-2: #2dd4bf;
+  --accent-soft: #1c2f2f;
+  --shadow: none;
+}
+
+h1, h2, h3, .pub-year, .tl-date {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+h1 { letter-spacing: -.01em; font-weight: 700; }
+.grad { background: none; color: var(--accent); -webkit-background-clip: initial; background-clip: initial; }
+h3 { font-weight: 700; }
+
+/* flatter cards */
+.card { box-shadow: none; border-radius: 20px; }
+.grid .card:hover { transform: none; border-color: var(--accent); }
+
+/* outlined section labels instead of filled gradient pills */
+h2 .pill-accent {
+  background: transparent; color: var(--accent);
+  border: 1.5px solid var(--accent);
+  text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; padding: 6px 18px;
+}
+.pill-accent { background: var(--accent); }
+.pill-live, .btn-primary, .brand, .lang button[aria-pressed="true"] { background: var(--accent); }
+.btn-primary { box-shadow: none; color: #fff; }
+[data-theme="dark"] .btn-primary, [data-theme="dark"] .brand, [data-theme="dark"] .lang button[aria-pressed="true"],
+[data-theme="dark"] .pill-live, [data-theme="dark"] .pill-accent:not(h2 .pill-accent) { color: #0b1512; }
+
+.nav { box-shadow: none; }
+
+/* timeline: accent rule on the left */
+.tl { border-left: 4px solid var(--accent); border-radius: 8px 20px 20px 8px; }
+
+/* hero photo: rounded square */
+.photo-placeholder, .hero-photo img { border-radius: 36px; border-width: 0; box-shadow: none; }

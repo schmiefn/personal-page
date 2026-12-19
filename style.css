@@ -221,3 +221,34 @@ footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 36
 @media (min-width: 2200px) {
   html { font-size: 22px; }
 }
+
+/* ---------- Default desktop layout: fixed sidebar + scrolling content ---------- */
+@media (min-width: 1100px) {
+  main {
+    display: grid;
+    grid-template-columns: 22rem minmax(0, 1fr);
+    column-gap: 4.5rem;
+    align-items: start;
+    padding-top: 6.5rem;
+  }
+  .hero {
+    position: sticky; top: 6.5rem;
+    grid-template-columns: 1fr; gap: 1.4rem; padding-top: 0;
+  }
+  .hero-photo { order: -1; }
+  .photo-placeholder, .hero-photo img { width: 13rem; height: 13rem; }
+  .hero h1 { font-size: 2.5rem; margin: .6rem 0; }
+  .lead { font-size: 1.05rem; }
+  .hero-links { margin-top: 12px; }
+  .hero .actions { margin-top: 18px; }
+
+  #sections { display: block; }
+  #sections > section, #sections > #education, #sections > #experience { grid-column: auto; }
+  section { padding-top: 0; margin-bottom: 3.5rem; }
+  #education .tl, #experience .tl { grid-template-columns: 200px 1fr; gap: 28px; }
+  #about .card { column-count: 1; }
+  .pub-thumb { width: 18rem; }
+}
+@media (min-width: 1500px) {
+  .nav, main { max-width: 86rem; }
+}
