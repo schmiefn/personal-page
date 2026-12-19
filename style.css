@@ -181,14 +181,34 @@ footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 36
   .hero { gap: 80px; padding-top: 80px; }
   .hero h1 { font-size: 3.6rem; }
   .lead { font-size: 1.25rem; }
-  .photo-placeholder, .hero-photo img { width: 320px; height: 320px; font-size: 5.5rem; }
+  .photo-placeholder, .hero-photo img { width: 20rem; height: 20rem; font-size: 5.5rem; }
   .card { padding: 32px 38px; }
   #about .card { font-size: 1.08rem; column-count: 2; column-gap: 48px; }
   #about .card p { break-inside: avoid; }
   .pub { grid-template-columns: 90px 1fr; gap: 28px; }
-  .pub-thumb { width: 420px; max-width: 45%; margin-left: 32px; }
+  .pub-thumb { width: 28rem; max-width: 45%; margin-left: 32px; }
   .pub h3 { font-size: 1.25rem; }
   .tl { grid-template-columns: 220px 1fr; gap: 32px; }
   .tl h3 { font-size: 1.2rem; }
   .bullets { font-size: 1rem; }
+}
+
+/* Education + Experience side by side */
+@media (min-width: 1250px) {
+  #sections { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; align-items: start; }
+  #sections > section { grid-column: 1 / -1; }
+  #sections > #education, #sections > #experience { grid-column: auto; }
+  #education .tl, #experience .tl { grid-template-columns: 1fr; gap: 6px; }
+}
+
+/* Large monitors: scale everything up (sizes are in rem) */
+@media (min-width: 1500px) {
+  html { font-size: 17.5px; }
+  .nav, main { max-width: 78rem; }
+}
+@media (min-width: 1800px) {
+  html { font-size: 19.5px; }
+}
+@media (min-width: 2200px) {
+  html { font-size: 22px; }
 }
