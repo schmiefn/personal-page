@@ -43,9 +43,9 @@ h2 .pill-accent {
   text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; padding: 6px 18px;
 }
 .pill-accent { background: var(--accent); }
-.pill-live, .btn-primary, .brand, .lang button[aria-pressed="true"] { background: var(--accent); }
+.pill-live, .btn-primary, .brand, .lang [aria-pressed="true"], .lang [aria-current="true"] { background: var(--accent); }
 .btn-primary { box-shadow: none; color: #fff; }
-[data-theme="dark"] .btn-primary, [data-theme="dark"] .brand, [data-theme="dark"] .lang button[aria-pressed="true"],
+[data-theme="dark"] .btn-primary, [data-theme="dark"] .brand, [data-theme="dark"] .lang [aria-pressed="true"], [data-theme="dark"] .lang [aria-current="true"],
 [data-theme="dark"] .pill-live, [data-theme="dark"] .pill-accent:not(h2 .pill-accent) { color: #0b1512; }
 
 .nav { box-shadow: none; }

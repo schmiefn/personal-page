@@ -1,9 +1,16 @@
 {
+  "baseUrl": "https://schmiefn.github.io/personal-page/",
   "name": "Fabian Schmierer",
   "photo": "assets/photo.jpg",
   "links": {
-    "scholar":  { "url": "https://scholar.google.com/citations?user=6BjAe24AAAAJ&hl=en" },
-    "linkedin": { "url": "https://www.linkedin.com/in/fabian-schmierer-677315277/" },
-    "visus":    { "url": "https://www.visus.uni-stuttgart.de/en/team/Schmierer/" }
+    "scholar": {
+      "url": "https://scholar.google.com/citations?user=6BjAe24AAAAJ&hl=en"
+    },
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/fabian-schmierer-677315277/"
+    },
+    "visus": {
+      "url": "https://www.visus.uni-stuttgart.de/en/team/Schmierer/"
+    }
   }
 }

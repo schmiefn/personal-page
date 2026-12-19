@@ -295,6 +295,19 @@
       ]
     },
     {
+      "id": "cv",
+      "type": "download",
+      "title": "CV",
+      "text": "My curriculum vitae as a PDF.",
+      "files": [
+        {
+          "label": "Download CV (PDF)",
+          "file": "",
+          "soon": "Coming soon"
+        }
+      ]
+    },
+    {
       "id": "contact",
       "type": "contact",
       "title": "Contact",
