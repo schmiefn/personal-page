@@ -37,14 +37,21 @@
         I am pursuing a PhD in <strong>computer graphics</strong>, with a focus on
         <strong>real-time rendering</strong>.
       </p>
+      <ul class="pills hero-links">
+        <!-- TODO: replace the mailto with your real email address. -->
+        <li><a class="pill pill-link pill-lg" href="mailto:YOUR.EMAIL@visus.uni-stuttgart.de">✉ Email</a></li>
+        <li><a class="pill pill-link pill-lg" href="https://scholar.google.com/citations?user=6BjAe24AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a class="pill pill-link pill-lg" href="https://www.linkedin.com/in/fabian-schmierer-677315277/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="pill pill-link pill-lg" href="https://www.visus.uni-stuttgart.de/en/team/Schmierer/" target="_blank" rel="noopener">VISUS profile</a></li>
+      </ul>
       <div class="actions">
         <a class="btn btn-primary" href="#publications">View publications</a>
         <a class="btn btn-ghost" href="#contact">Get in touch</a>
       </div>
     </div>
     <div class="hero-photo">
-      <!-- Replace with your photo: put it at assets/photo.jpg and swap the div for <img src="assets/photo.jpg" alt="Portrait of Fabian Schmierer"> -->
-      <div class="photo-placeholder" aria-hidden="true">FS</div>
+      <img src="assets/photo.jpg" alt="Portrait of Fabian Schmierer" width="220" height="220"
+           onerror="this.outerHTML='<div class=&quot;photo-placeholder&quot; aria-hidden=&quot;true&quot;>FS</div>'">
     </div>
   </section>
 
@@ -97,13 +104,15 @@
       <li class="card pub">
         <div class="pub-year">2023</div>
         <div>
+          <img class="pub-thumb" src="assets/teasers/eurovis2023-poster.jpg" alt="Teaser figure: floor view, transition view, 3D view, heatmap and timeline of the Latin formation dance prototype" loading="lazy">
           <h3>Visual Planning and Analysis of Latin Formation Dance Patterns</h3>
           <p class="authors">Samuel Beck, Nina Doerr, <strong>Fabian Schmierer</strong>, Michael Sedlmair, Steffen Koch</p>
+          <p class="venue">EuroVis 2023 – Posters (Eurographics Conference on Visualization)</p>
           <ul class="pills">
-            <li class="pill pill-sm">Visualization</li>
+            <li class="pill pill-sm">Poster</li>
             <li class="pill pill-sm">Dance</li>
           </ul>
-          <!-- TODO: verify year and venue, add link / PDF. -->
+          <p class="links"><a class="link" href="https://doi.org/10.2312/evp.20231076" target="_blank" rel="noopener">DOI ↗</a> · <a class="link" href="https://visvar.github.io/assets/pdf/beck2023visual.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
         </div>
       </li>
     </ol>
@@ -172,11 +181,12 @@
         </div>
       </li>
       <li class="card tl">
-        <div class="tl-date">Oct 2020 – Jun 2024</div>
+        <div class="tl-date">Oct 2020 – 2025</div>
         <div>
           <h3>Student Teaching Assistant</h3>
           <p class="where">University of Stuttgart</p>
           <ul class="bullets">
+            <li><strong>Real-Time Graphics</strong> (2025): <em>Exercise Lead</em> (German: <em>Übungsleitung</em>). Organized the course, created new teaching material and held all exercise sessions</li>
             <li><strong>Human-Computer Interaction</strong> (2022–2024, summer terms): supervised exercise groups of up to 30 students, graded assignments</li>
             <li><strong>Data Structures and Algorithms</strong> (2021–2022, summer terms): exercise groups of up to 20, grading, supplementary lecture material, exam preparation</li>
             <li><strong>Programming and Software Development</strong> (2020–2023, winter terms): exercise groups of up to 15, grading</li>
