@@ -32,7 +32,12 @@
         "style": "ghost"
       }
     ],
-    "photoAlt": "Porträt von Fabian Schmierer"
+    "photoAlt": "Porträt von Fabian Schmierer",
+    "cv": {
+      "label": "Lebenslauf (PDF)",
+      "file": "",
+      "soon": "Demnächst verfügbar"
+    }
   },
   "sections": [
     {
@@ -293,19 +298,6 @@
             "Vicon Motion Capture",
             "VR-Eingabe"
           ]
-        }
-      ]
-    },
-    {
-      "id": "cv",
-      "type": "download",
-      "title": "Lebenslauf",
-      "text": "Mein Lebenslauf als PDF.",
-      "files": [
-        {
-          "label": "Lebenslauf herunterladen (PDF)",
-          "file": "",
-          "soon": "Demnächst verfügbar"
         }
       ]
     },

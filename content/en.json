@@ -32,7 +32,12 @@
         "style": "ghost"
       }
     ],
-    "photoAlt": "Portrait of Fabian Schmierer"
+    "photoAlt": "Portrait of Fabian Schmierer",
+    "cv": {
+      "label": "CV (PDF)",
+      "file": "",
+      "soon": "Coming soon"
+    }
   },
   "sections": [
     {
@@ -291,19 +296,6 @@
             "Vicon motion capture",
             "VR input"
           ]
-        }
-      ]
-    },
-    {
-      "id": "cv",
-      "type": "download",
-      "title": "CV",
-      "text": "My curriculum vitae as a PDF.",
-      "files": [
-        {
-          "label": "Download CV (PDF)",
-          "file": "",
-          "soon": "Coming soon"
         }
       ]
     },

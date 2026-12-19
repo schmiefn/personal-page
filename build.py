@@ -77,7 +77,7 @@ def pills(tags, small=True):
     return '<ul class="pills">' + "".join(items) + "</ul>"
 
 
-def link_pills(keys, labels, ctx, large):
+def link_pills(keys, labels, ctx, large, extra=""):
     out = []
     for k in keys:
         link = ctx.site["links"].get(k)
@@ -86,7 +86,18 @@ def link_pills(keys, labels, ctx, large):
         u = ctx.url(link["url"])
         cls = "pill pill-link" + (" pill-lg" if large else "")
         out.append(f'<li><a class="{cls}" href="{esc(u)}"{ctx.attrs(u)}>{esc(labels.get(k, k))}</a></li>')
-    return f'<ul class="pills{" hero-links" if large else ""}">' + "".join(out) + "</ul>"
+    return f'<ul class="pills{" hero-links" if large else ""}">' + "".join(out) + extra + "</ul>"
+
+
+def cv_pill(cv, ctx):
+    """CV pill for the sidebar link row; disabled with a 'coming soon' label until a file is set."""
+    if not cv:
+        return ""
+    if cv.get("file"):
+        return (f'<li><a class="pill pill-lg pill-cv" href="{esc(ctx.url(cv["file"]))}" download>'
+                f'⬇ {esc(cv["label"])}</a></li>')
+    soon = f' <span class="soon">{esc(cv["soon"])}</span>' if cv.get("soon") else ""
+    return f'<li><span class="pill pill-lg pill-cv pill-disabled" aria-disabled="true">⬇ {esc(cv["label"])}{soon}</span></li>'
 
 
 # ---------------- section renderers ----------------
@@ -263,7 +274,7 @@ def build_page(site, lang, template, base, year):
         f'<span class="pill pill-accent">{esc(h["badge"])}</span>'
         f'<h1>{esc(c["ui"]["greeting"])} <span class="grad">{esc(site["name"])}</span></h1>'
         f'<p class="lead">{ctx.md(h["intro"])}</p>'
-        + link_pills(h.get("links", []), c["ui"]["linkLabels"], ctx, True)
+        + link_pills(h.get("links", []), c["ui"]["linkLabels"], ctx, True, cv_pill(h.get("cv"), ctx))
         + f'<div class="actions">{buttons}</div></div>'
         f'<div class="hero-photo"><img src="{esc(ctx.root + site["photo"])}" '
         f'alt="{esc(h.get("photoAlt", site["name"]))}" width="220" height="220"></div>')

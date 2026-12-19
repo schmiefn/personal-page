@@ -138,6 +138,9 @@ h2 .pill { font-size: 1.05rem; padding: 7px 20px; }
 .grid .card:hover { transform: translateY(-4px); }
 .grid .card p { color: var(--muted); font-size: .95rem; margin: 0; }
 
+.pill-cv { background: var(--surface); }
+.pill-disabled { opacity: .8; cursor: not-allowed; border-style: dashed; }
+.pill-disabled .soon { font-size: .72rem; opacity: .85; margin-left: 4px; }
 .download p { margin-bottom: 0; }
 .download .actions { margin-top: 14px; }
 .btn-disabled { opacity: .75; cursor: not-allowed; display: inline-flex; align-items: center; gap: 10px; }
@@ -239,7 +242,8 @@ footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 36
   }
   .hero {
     position: sticky; top: 6.5rem;
-    grid-template-columns: 1fr; gap: 1.4rem; padding-top: 0;
+    max-height: calc(100vh - 7.5rem); overflow-y: auto; scrollbar-width: none;
+    grid-template-columns: 1fr; gap: 1.4rem; padding: 0 .5rem 1.5rem 0;
   }
   .hero-photo { order: -1; }
   .photo-placeholder, .hero-photo img { width: 13rem; height: 13rem; }

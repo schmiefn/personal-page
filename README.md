@@ -26,11 +26,12 @@ Structure of `en.json` / `de.json`:
   - `type: "publications"` → `items` (`year`, `title`, `authors`, optional `note`, `venue`, `tags`, `links`, `image`, `imageAlt`) and optional `footnote`
   - `type: "timeline"` → `items` (`date`, `title`, `subtitle`, `text`, `bullets`, `tags`)
   - `type: "skills"` → `groups` (`title`, `tags`)
-  - `type: "download"` → `text`, `files` (`label`, `file`, `soon`). While `file` is empty a disabled "coming soon" button is shown; to publish your CV put the PDF in `assets/` and set e.g. `"file": "assets/cv.pdf"` (in both language files)
+  - `type: "download"` → `text`, `files` (`label`, `file`, `soon`): an optional download card (not used at the moment)
   - `type: "contact"` → `name`, `address` (lines), `links`
 
 Inline formatting in text fields: `**bold**`, `*italic*`, `[text](https://…)`; `[text](link:scholar)` uses a URL from `site.json`. A tag can be a string or `{ "text": "…", "highlight": true }`.
 
+**CV:** the sidebar button is configured in `hero.cv` (`label`, `file`, `soon`). While `file` is empty it shows a disabled "coming soon" button; to publish, put the PDF in `assets/` and set e.g. `"file": "assets/cv.pdf"` in both language files (use a different PDF per language if you like), then rebuild.
 **Add a news item:** add an object at the top of the `news` → `items` list in both files.
 **Add a publication:** copy one object in the `publications` → `items` list, in both files, and put the teaser image in `assets/teasers/`. Publications are also written into the page's structured data (JSON-LD) automatically.
 **Add a link:** add it to `content/site.json` under `links`, its label under `ui.linkLabels` in both language files, and its key to `hero.links` / the contact `links`.
