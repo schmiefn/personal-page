@@ -15,7 +15,7 @@ Structure of `en.json` / `de.json`:
 - `meta`, `ui`, `hero`: page title/description, small UI strings, intro block and top links.
 - `sections`: ordered list. Each section has `id`, `type`, `title` (optional `nav` = shorter menu label). Reorder, remove or add sections by editing this list.
   - `type: "text"` → `paragraphs`
-  - `type: "publications"` → `items` (`year`, `title`, `authors`, `venue`, `tags`, `links`, `image`, `imageAlt`) and optional `footnote`
+  - `type: "publications"` → `items` (`year`, `title`, `authors`, optional `note`, `venue`, `tags`, `links`, `image`, `imageAlt`) and optional `footnote`
   - `type: "timeline"` → `items` (`date`, `title`, `subtitle`, `text`, `bullets`, `tags`)
   - `type: "contact"` → `name`, `address` (lines), `links`
 

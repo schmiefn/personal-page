@@ -40,7 +40,8 @@
         {
           "year": "2026",
           "title": "Amulet: Frame Extrapolation Through Sparse Layered Scene Representation and Adaptive Shading",
-          "authors": "Sebastian Künzel, **Fabian Schmierer**, Sergej Geringer, Guido Reina, Daniel Weiskopf, Dieter Schmalstieg *et al.*",
+          "authors": "Sebastian Künzel∗, **Fabian Schmierer∗**, Sergej Geringer, Guido Reina, Daniel Weiskopf, Dieter Schmalstieg",
+          "note": "∗ Shared first authors, contributed equally",
           "tags": ["arXiv", "cs.GR", "Frame Generation"],
           "links": [
             { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2608.10423" },

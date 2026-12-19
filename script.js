@@ -72,6 +72,7 @@
           '<h3>' + md(p.title) + '</h3>' +
           (p.authors ? '<p class="authors">' + md(p.authors) + '</p>' : '') +
           (p.venue ? '<p class="venue">' + md(p.venue) + '</p>' : '') +
+          (p.note ? '<p class="pub-note">' + md(p.note) + '</p>' : '') +
           pills(p.tags, true) +
           (p.links && p.links.length ? '<p class="links">' + p.links.map(function (l) {
             var u = url(l.url);
