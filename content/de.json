@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "title": "Fabian Schmierer – Doktorand am VISUS, Universität Stuttgart",
+    "description": "Persönliche Seite von Fabian Schmierer, Doktorand am Visualisierungsinstitut (VISUS) der Universität Stuttgart."
+  },
+  "ui": {
+    "greeting": "Hallo, ich bin",
+    "footer": "Universität Stuttgart",
+    "linkLabels": {
+      "scholar": "Google Scholar",
+      "linkedin": "LinkedIn",
+      "visus": "VISUS-Profil"
+    }
+  },
+  "hero": {
+    "badge": "Doktorand · Computergrafik",
+    "intro": "Ich arbeite am **Visualisierungsinstitut (VISUS)** der **Universität Stuttgart**, in der Abteilung Visual Computing. Ich promoviere im Bereich **Computergrafik** mit Schwerpunkt **Echtzeit-Rendering**.",
+    "links": ["scholar", "linkedin", "visus"],
+    "buttons": [
+      { "label": "Publikationen ansehen", "target": "#publications", "style": "primary" },
+      { "label": "Kontakt aufnehmen", "target": "#contact", "style": "ghost" }
+    ],
+    "photoAlt": "Porträt von Fabian Schmierer"
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "Über mich",
+      "paragraphs": [
+        "Ich bin Doktorand im Bereich Computergrafik am VISUS, dem Visualisierungsinstitut der Universität Stuttgart. In meiner Promotion beschäftige ich mich mit Echtzeit-Rendering, insbesondere mit Frame-Generierung, Remote Rendering, globaler Beleuchtung und Level-of-Detail-Verfahren.",
+        "Daneben habe ich an interaktiver Visualisierung für Planungs- und Analyseaufgaben gearbeitet, zum Beispiel an Werkzeugen, die Choreografen bei der Planung und Bewertung von Gruppenformationen im Tanz unterstützen."
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "publications",
+      "title": "Publikationen",
+      "items": [
+        {
+          "year": "2026",
+          "title": "Amulet: Frame Extrapolation Through Sparse Layered Scene Representation and Adaptive Shading",
+          "authors": "Sebastian Künzel, **Fabian Schmierer**, Sergej Geringer, Guido Reina, Daniel Weiskopf, Dieter Schmalstieg *et al.*",
+          "tags": ["arXiv", "cs.GR", "Frame-Generierung"],
+          "links": [
+            { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2608.10423" },
+            { "label": "DOI ↗", "url": "https://doi.org/10.48550/arXiv.2608.10423" }
+          ],
+          "image": "assets/teasers/amulet-2026.jpg",
+          "imageAlt": "Teaser-Abbildung: Amulet-Frame-Extrapolation zu den Zeitpunkten t+0, t+3 und t+9 mit Fehlerkarten im Vergleich zu DLSS 4.5 und MobFGSR"
+        },
+        {
+          "year": "2024",
+          "title": "ChoreoVis: Planning and Assessing Formations in Dance Choreographies",
+          "authors": "Samuel Beck, Nina Doerr, Kuno Kurzhals, Alexander Riedlinger, **Fabian Schmierer**, Michael Sedlmair, Steffen Koch",
+          "venue": "*Computer Graphics Forum*, 43(3), e15104",
+          "tags": ["Journal", "Tanz", { "text": "▶ Online ausprobieren", "highlight": true }],
+          "links": [
+            { "label": "DOI ↗", "url": "https://doi.org/10.1111/cgf.15104" },
+            { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2404.04100" },
+            { "label": "Tool online ausprobieren ↗", "url": "https://botafigure.web.app/" }
+          ],
+          "image": "assets/teasers/choreovis-2024.jpg",
+          "imageAlt": "Teaser-Abbildung: geplante Formation, Tanzvideo, tatsächliche Formation und Abweichungs-Zeitleiste in ChoreoVis"
+        },
+        {
+          "year": "2023",
+          "title": "Visual Planning and Analysis of Latin Formation Dance Patterns",
+          "authors": "Samuel Beck, Nina Doerr, **Fabian Schmierer**, Michael Sedlmair, Steffen Koch",
+          "venue": "EuroVis 2023 – Posters (Eurographics Conference on Visualization)",
+          "tags": ["Poster", "Tanz"],
+          "links": [
+            { "label": "DOI ↗", "url": "https://doi.org/10.2312/evp.20231076" },
+            { "label": "PDF ↗", "url": "https://visvar.github.io/assets/pdf/beck2023visual.pdf" }
+          ],
+          "image": "assets/teasers/eurovis2023-poster.jpg",
+          "imageAlt": "Teaser-Abbildung: Tanzflächen-, Übergangs-, 3D- und Heatmap-Ansicht sowie Zeitleiste des Prototyps für Lateinformationstanz"
+        }
+      ],
+      "footnote": "Vollständige, aktuelle Liste auf [Google Scholar](link:scholar)."
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Ausbildung",
+      "items": [
+        {
+          "date": "Apr. 2023 – Apr. 2025",
+          "title": "M.Sc. Informatik",
+          "subtitle": "Universität Stuttgart · Note 1,0",
+          "text": "Masterarbeit: *Amulet – Frame extrapolation using tiled layered caches*",
+          "tags": ["🏆 Rul-Gunzenhäuser-Preis"]
+        },
+        {
+          "date": "Okt. 2019 – März 2023",
+          "title": "B.Sc. Informatik",
+          "subtitle": "Universität Stuttgart · Note 1,6",
+          "text": "Bachelorarbeit: *Visuelle Unterstützung bei der Planung der Bildentwicklung in Lateinformationschoreografien*"
+        },
+        {
+          "date": "2018",
+          "title": "Abitur",
+          "subtitle": "Gymnasium Friedrich II · Note 1,0",
+          "tags": [
+            "🏆 Preis der Stiftung für Humanismus (Latein)",
+            "🏆 Preis der Deutschen Physikalischen Gesellschaft",
+            "🏆 Preis der Deutschen Mathematiker-Vereinigung",
+            "🏆 Zukunftspreis, Bosch Automotive Steering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Berufserfahrung",
+      "nav": "Erfahrung",
+      "items": [
+        {
+          "date": "Feb. 2026 – heute",
+          "title": "Doktorand",
+          "subtitle": "Visualisierungsinstitut (VISUS), Universität Stuttgart",
+          "text": "Promotion in Computergrafik mit Schwerpunkt Echtzeit-Rendering. Lehre:",
+          "bullets": [
+            "**Computergrafik** (Bachelor): Organisation und Durchführung der Übungen, Halten von Vorlesungen und Leitung von Übungsterminen",
+            "**Real-Time Graphics** (Master): Organisation und Durchführung der Übungen, Halten von Vorlesungen und Leitung von Übungsterminen"
+          ]
+        },
+        {
+          "date": "Mai 2023 – Feb. 2026",
+          "title": "Wissenschaftliche Hilfskraft",
+          "subtitle": "Institut für Visualisierung und Interaktive Systeme, Universität Stuttgart",
+          "bullets": [
+            "Interaktives Informationsvisualisierungs-Werkzeug für den Sportbereich (React, TypeScript, Three.js)",
+            "Vergleich von klassischer VR-Eingabe und Motion Capturing (Unity, Vicon)",
+            "ChoreoVis: Planung und Bewertung von Formationen in Tanzchoreografien"
+          ]
+        },
+        {
+          "date": "Okt. 2020 – 2025",
+          "title": "Tutor (studentische Hilfskraft in der Lehre)",
+          "subtitle": "Universität Stuttgart",
+          "bullets": [
+            "**Real-Time Graphics** (2025): *Übungsleitung* (englisch: *Exercise Lead*). Organisation der Veranstaltung, Erstellung neuer Lehrmaterialien und Durchführung aller Übungstermine",
+            "**Mensch-Computer-Interaktion** (2022–2024, Sommersemester): Betreuung von Übungsgruppen mit bis zu 30 Studierenden, Korrektur von Abgaben",
+            "**Datenstrukturen und Algorithmen** (2021–2022, Sommersemester): Übungsgruppen mit bis zu 20 Studierenden, Korrektur, ergänzende Vorlesungsmaterialien, Klausurvorbereitung",
+            "**Programmierung und Softwareentwicklung** (2020–2023, Wintersemester): Übungsgruppen mit bis zu 15 Studierenden, Korrektur",
+            "**Technische Grundlagen der Informatik** (2020–2022, Wintersemester): Übungsgruppen mit bis zu 25 Studierenden, Korrektur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Kontakt",
+      "name": "Fabian Schmierer, M.Sc.",
+      "address": [
+        "Visualisierungsinstitut (VISUS)",
+        "Universität Stuttgart",
+        "Allmandring 19, 70569 Stuttgart",
+        "Raum 01.031"
+      ],
+      "links": ["linkedin", "scholar", "visus"]
+    }
+  ]
+}

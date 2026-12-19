@@ -1,14 +1,38 @@
 # Personal page – Fabian Schmierer
 
-Static site (HTML/CSS/JS, no build step) for GitHub Pages.
+Static, bilingual (English/German) site for GitHub Pages. No build step.
 
-## Before publishing – fill in the TODOs
-Search `index.html` for `TODO`: email address, photo (`assets/photo.jpg`), short bio, verified publication metadata/links, optional Scholar/GitHub/ORCID links.
+## Editing content
+All text lives in JSON files; `index.html`, `style.css` and `script.js` normally never need to change.
+
+| File | Purpose |
+|---|---|
+| `content/en.json` | English texts and entries |
+| `content/de.json` | German texts and entries |
+| `content/site.json` | Language-independent data: name, photo path, link URLs (`scholar`, `linkedin`, `visus`) |
+
+Structure of `en.json` / `de.json`:
+- `meta`, `ui`, `hero`: page title/description, small UI strings, intro block and top links.
+- `sections`: ordered list. Each section has `id`, `type`, `title` (optional `nav` = shorter menu label). Reorder, remove or add sections by editing this list.
+  - `type: "text"` → `paragraphs`
+  - `type: "publications"` → `items` (`year`, `title`, `authors`, `venue`, `tags`, `links`, `image`, `imageAlt`) and optional `footnote`
+  - `type: "timeline"` → `items` (`date`, `title`, `subtitle`, `text`, `bullets`, `tags`)
+  - `type: "contact"` → `name`, `address` (lines), `links`
+
+Inline formatting in text fields: `**bold**`, `*italic*`, `[text](https://…)`; `[text](link:scholar)` uses a URL from `site.json`. A tag can be a string or `{ "text": "…", "highlight": true }`.
+
+**Add a publication:** copy one object in the `publications` → `items` list, in both `en.json` and `de.json`, and put the teaser image in `assets/teasers/`.
+**Add a link:** add it to `content/site.json` under `links`, its label under `ui.linkLabels` in both language files, and its key to `hero.links` / the contact `links`.
+Keep the JSON valid (commas, double quotes); check with https://jsonlint.com if the page shows an error.
+
+## Language
+The EN/DE switch in the header remembers the choice. Default is the browser language; `?lang=de` or `?lang=en` forces one.
 
 ## Deploy
 1. Create a GitHub repo named `<username>.github.io` (or any name).
-2. `git add . && git commit -m "Add personal page" && git branch -M main && git remote add origin <repo-url> && git push -u origin main`
+2. `git remote add origin <repo-url>` then `git push -u origin main`
 3. Repo → Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
 
 ## Local preview
-`python -m http.server 8000` then open http://127.0.0.1:8000
+The content is loaded with `fetch`, so opening `index.html` directly from disk does not work. Use:
+`python -m http.server 8000` and open http://127.0.0.1:8000

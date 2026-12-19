@@ -10,229 +10,30 @@
 </head>
 <body>
 
+<!-- All text content lives in content/*.json. This file is only the page shell. -->
+
 <header class="nav-wrap">
   <nav class="nav" aria-label="Main">
     <a class="brand" href="#top">FS</a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button id="theme" class="icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <ul id="nav-links"></ul>
+    <div class="nav-tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="de">DE</button>
+      </div>
+      <button id="theme" class="icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    </div>
   </nav>
 </header>
 
 <main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-text">
-      <span class="pill pill-accent">Doctoral Researcher · Computer Graphics</span>
-      <h1>Hi, I'm <span class="grad">Fabian Schmierer</span></h1>
-      <p class="lead">
-        I work at the <strong>Visualization Research Center (VISUS)</strong> at the
-        <strong>University of Stuttgart</strong>, in the Department of Visual Computing.
-        I am pursuing a PhD in <strong>computer graphics</strong>, with a focus on
-        <strong>real-time rendering</strong>.
-      </p>
-      <ul class="pills hero-links">
-        <!-- TODO: replace the mailto with your real email address. -->
-        <li><a class="pill pill-link pill-lg" href="mailto:YOUR.EMAIL@visus.uni-stuttgart.de">✉ Email</a></li>
-        <li><a class="pill pill-link pill-lg" href="https://scholar.google.com/citations?user=6BjAe24AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-        <li><a class="pill pill-link pill-lg" href="https://www.linkedin.com/in/fabian-schmierer-677315277/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a class="pill pill-link pill-lg" href="https://www.visus.uni-stuttgart.de/en/team/Schmierer/" target="_blank" rel="noopener">VISUS profile</a></li>
-      </ul>
-      <div class="actions">
-        <a class="btn btn-primary" href="#publications">View publications</a>
-        <a class="btn btn-ghost" href="#contact">Get in touch</a>
-      </div>
-    </div>
-    <div class="hero-photo">
-      <img src="assets/photo.jpg" alt="Portrait of Fabian Schmierer" width="220" height="220"
-           onerror="this.outerHTML='<div class=&quot;photo-placeholder&quot; aria-hidden=&quot;true&quot;>FS</div>'">
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <h2><span class="pill pill-accent">About</span></h2>
-    <div class="card">
-      <p>
-        I am a doctoral researcher in computer graphics at VISUS, the Visualization Research
-        Center of the University of Stuttgart. My PhD research focuses on real-time rendering,
-        including frame generation, remote rendering, global illumination and level-of-detail methods.
-      </p>
-      <p>
-        Alongside this, I have worked on interactive visualization for planning and analysis tasks,
-        for example tools that help choreographers plan and assess group formations in dance.
-      </p>
-    </div>
-  </section>
-
-  <!-- PUBLICATIONS -->
-  <section id="publications">
-    <h2><span class="pill pill-accent">Publications</span></h2>
-    <ol class="pubs">
-      <li class="card pub">
-        <div class="pub-year">2026</div>
-        <div>
-          <img class="pub-thumb" src="assets/teasers/amulet-2026.jpg" alt="Teaser figure: Amulet frame extrapolation results at t+0, t+3 and t+9 with error maps against DLSS 4.5 and MobFGSR" loading="lazy">
-          <h3>Amulet: Frame Extrapolation Through Sparse Layered Scene Representation and Adaptive Shading</h3>
-          <p class="authors">Sebastian Künzel, <strong>Fabian Schmierer</strong>, Sergej Geringer, Guido Reina, Daniel Weiskopf, Dieter Schmalstieg <em>et al.</em></p>
-          <ul class="pills">
-            <li class="pill pill-sm">arXiv</li>
-            <li class="pill pill-sm">cs.GR</li>
-            <li class="pill pill-sm">Frame Generation</li>
-          </ul>
-          <p class="links"><a class="link" href="https://arxiv.org/abs/2608.10423" target="_blank" rel="noopener">arXiv ↗</a> · <a class="link" href="https://doi.org/10.48550/arXiv.2608.10423" target="_blank" rel="noopener">DOI ↗</a></p>
-        </div>
-      </li>
-      <li class="card pub">
-        <div class="pub-year">2024</div>
-        <div>
-          <img class="pub-thumb" src="assets/teasers/choreovis-2024.jpg" alt="Teaser figure: planned formation, dance performance video, performed formation and deviation timeline in ChoreoVis" loading="lazy">
-          <h3>ChoreoVis: Planning and Assessing Formations in Dance Choreographies</h3>
-          <p class="authors">Samuel Beck, Nina Doerr, Kuno Kurzhals, Alexander Riedlinger, <strong>Fabian Schmierer</strong>, Michael Sedlmair, Steffen Koch</p>
-          <p class="venue"><em>Computer Graphics Forum</em>, 43(3), e15104</p>
-          <ul class="pills">
-            <li class="pill pill-sm">Journal</li>
-            <li class="pill pill-sm">Dance</li>
-            <li class="pill pill-sm pill-live">▶ Try it online</li>
-          </ul>
-          <p class="links"><a class="link" href="https://doi.org/10.1111/cgf.15104" target="_blank" rel="noopener">DOI ↗</a> · <a class="link" href="https://arxiv.org/abs/2404.04100" target="_blank" rel="noopener">arXiv ↗</a> · <a class="link" href="https://botafigure.web.app/" target="_blank" rel="noopener">Try the tool online ↗</a></p>
-        </div>
-      </li>
-      <li class="card pub">
-        <div class="pub-year">2023</div>
-        <div>
-          <img class="pub-thumb" src="assets/teasers/eurovis2023-poster.jpg" alt="Teaser figure: floor view, transition view, 3D view, heatmap and timeline of the Latin formation dance prototype" loading="lazy">
-          <h3>Visual Planning and Analysis of Latin Formation Dance Patterns</h3>
-          <p class="authors">Samuel Beck, Nina Doerr, <strong>Fabian Schmierer</strong>, Michael Sedlmair, Steffen Koch</p>
-          <p class="venue">EuroVis 2023 – Posters (Eurographics Conference on Visualization)</p>
-          <ul class="pills">
-            <li class="pill pill-sm">Poster</li>
-            <li class="pill pill-sm">Dance</li>
-          </ul>
-          <p class="links"><a class="link" href="https://doi.org/10.2312/evp.20231076" target="_blank" rel="noopener">DOI ↗</a> · <a class="link" href="https://visvar.github.io/assets/pdf/beck2023visual.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
-        </div>
-      </li>
-    </ol>
-    <p class="muted">Full, up-to-date list on <a href="https://scholar.google.com/citations?user=6BjAe24AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <h2><span class="pill pill-accent">Education</span></h2>
-    <ol class="timeline">
-      <li class="card tl">
-        <div class="tl-date">Apr 2023 – Apr 2025</div>
-        <div>
-          <h3>M.Sc. Computer Science</h3>
-          <p class="where">University of Stuttgart · Grade 1.0</p>
-          <p>Master's thesis: <em>Amulet – Frame extrapolation using tiled layered caches</em></p>
-          <ul class="pills"><li class="pill pill-sm">🏆 Rul Gunzenhäuser Prize</li></ul>
-        </div>
-      </li>
-      <li class="card tl">
-        <div class="tl-date">Oct 2019 – Mar 2023</div>
-        <div>
-          <h3>B.Sc. Computer Science</h3>
-          <p class="where">University of Stuttgart · Grade 1.6</p>
-          <p>Bachelor's thesis: <em>Visual support for planning image development in Latin formation choreographies</em> (German: <em>Visuelle Unterstützung bei der Planung der Bildentwicklung in Lateinformationschoreografien</em>)</p>
-        </div>
-      </li>
-      <li class="card tl">
-        <div class="tl-date">2018</div>
-        <div>
-          <h3>Abitur</h3>
-          <p class="where">Gymnasium Friedrich II · Grade 1.0</p>
-          <ul class="pills">
-            <li class="pill pill-sm">🏆 Prize for Latin, Stiftung für Humanismus</li>
-            <li class="pill pill-sm">🏆 Prize of the German Physical Society</li>
-            <li class="pill pill-sm">🏆 Prize of the German Mathematical Society</li>
-            <li class="pill pill-sm">🏆 Zukunftspreis, Bosch Automotive Steering</li>
-          </ul>
-        </div>
-      </li>
-    </ol>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <h2><span class="pill pill-accent">Experience</span></h2>
-    <ol class="timeline">
-      <li class="card tl">
-        <div class="tl-date">Feb 2026 – today</div>
-        <div>
-          <h3>Doctoral Researcher</h3>
-          <p class="where">Visualization Research Center (VISUS), University of Stuttgart</p>
-          <p>PhD in computer graphics with a focus on real-time rendering. Teaching:</p>
-          <ul class="bullets">
-            <li><strong>Computer Graphics</strong> (Bachelor): organizing and holding exercises, giving lectures and running exercise sessions</li>
-            <li><strong>Real-Time Graphics</strong> (Master): organizing and holding exercises, giving lectures and running exercise sessions</li>
-          </ul>
-        </div>
-      </li>
-      <li class="card tl">
-        <div class="tl-date">May 2023 – Feb 2026</div>
-        <div>
-          <h3>Student Research Assistant</h3>
-          <p class="where">Institute for Visualization and Interactive Systems, University of Stuttgart</p>
-          <ul class="bullets">
-            <li>Interactive information visualization tool for the sports domain (React, TypeScript, Three.js)</li>
-            <li>Comparison of traditional VR input and motion capturing (Unity, Vicon)</li>
-            <li>ChoreoVis: planning and assessing formations in dance choreographies</li>
-          </ul>
-        </div>
-      </li>
-      <li class="card tl">
-        <div class="tl-date">Oct 2020 – 2025</div>
-        <div>
-          <h3>Student Teaching Assistant</h3>
-          <p class="where">University of Stuttgart</p>
-          <ul class="bullets">
-            <li><strong>Real-Time Graphics</strong> (2025): <em>Exercise Lead</em> (German: <em>Übungsleitung</em>). Organized the course, created new teaching material and held all exercise sessions</li>
-            <li><strong>Human-Computer Interaction</strong> (2022–2024, summer terms): supervised exercise groups of up to 30 students, graded assignments</li>
-            <li><strong>Data Structures and Algorithms</strong> (2021–2022, summer terms): exercise groups of up to 20, grading, supplementary lecture material, exam preparation</li>
-            <li><strong>Programming and Software Development</strong> (2020–2023, winter terms): exercise groups of up to 15, grading</li>
-            <li><strong>Technical Foundations of Computer Science</strong> (2020–2022, winter terms): exercise groups of up to 25, grading</li>
-          </ul>
-        </div>
-      </li>
-    </ol>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <h2><span class="pill pill-accent">Contact</span></h2>
-    <div class="card contact">
-      <div>
-        <h3>Fabian Schmierer, M.Sc.</h3>
-        <p>
-          Visualization Research Center (VISUS)<br>
-          University of Stuttgart<br>
-          Allmandring 19, 70569 Stuttgart, Germany<br>
-          Room 01.031
-        </p>
-      </div>
-      <ul class="pills">
-        <!-- TODO: replace the href/text below with your real email address. -->
-        <li><a class="pill pill-link" href="mailto:YOUR.EMAIL@visus.uni-stuttgart.de">✉ Email</a></li>
-        <li><a class="pill pill-link" href="https://www.visus.uni-stuttgart.de/en/team/Schmierer/">VISUS profile</a></li>
-        <li><a class="pill pill-link" href="https://www.linkedin.com/in/fabian-schmierer-677315277/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a class="pill pill-link" href="https://scholar.google.com/citations?user=6BjAe24AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-        <!-- <li><a class="pill pill-link" href="https://github.com/...">GitHub</a></li> -->
-        <!-- <li><a class="pill pill-link" href="https://orcid.org/...">ORCID</a></li> -->
-      </ul>
-    </div>
-  </section>
-
+  <section class="hero" id="hero"></section>
+  <div id="sections"></div>
+  <noscript><p class="card">Please enable JavaScript to view this page.<br>Bitte aktiviere JavaScript, um diese Seite anzuzeigen.</p></noscript>
 </main>
 
 <footer>
-  <p>© <span id="year">2026</span> Fabian Schmierer · University of Stuttgart</p>
+  <p>© <span id="year">2026</span> <span id="footer-name">Fabian Schmierer</span> · <span id="footer-text"></span></p>
 </footer>
 
 <script src="script.js"></script>

@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fabian Schmierer – Doctoral Researcher at VISUS, University of Stuttgart",
+    "description": "Personal page of Fabian Schmierer, doctoral researcher at the Visualization Research Center (VISUS), University of Stuttgart."
+  },
+  "ui": {
+    "greeting": "Hi, I'm",
+    "footer": "University of Stuttgart",
+    "linkLabels": {
+      "scholar": "Google Scholar",
+      "linkedin": "LinkedIn",
+      "visus": "VISUS profile"
+    }
+  },
+  "hero": {
+    "badge": "Doctoral Researcher · Computer Graphics",
+    "intro": "I work at the **Visualization Research Center (VISUS)** at the **University of Stuttgart**, in the Department of Visual Computing. I am pursuing a PhD in **computer graphics**, with a focus on **real-time rendering**.",
+    "links": ["scholar", "linkedin", "visus"],
+    "buttons": [
+      { "label": "View publications", "target": "#publications", "style": "primary" },
+      { "label": "Get in touch", "target": "#contact", "style": "ghost" }
+    ],
+    "photoAlt": "Portrait of Fabian Schmierer"
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About",
+      "paragraphs": [
+        "I am a doctoral researcher in computer graphics at VISUS, the Visualization Research Center of the University of Stuttgart. My PhD research focuses on real-time rendering, including frame generation, remote rendering, global illumination and level-of-detail methods.",
+        "Alongside this, I have worked on interactive visualization for planning and analysis tasks, for example tools that help choreographers plan and assess group formations in dance."
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "publications",
+      "title": "Publications",
+      "items": [
+        {
+          "year": "2026",
+          "title": "Amulet: Frame Extrapolation Through Sparse Layered Scene Representation and Adaptive Shading",
+          "authors": "Sebastian Künzel, **Fabian Schmierer**, Sergej Geringer, Guido Reina, Daniel Weiskopf, Dieter Schmalstieg *et al.*",
+          "tags": ["arXiv", "cs.GR", "Frame Generation"],
+          "links": [
+            { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2608.10423" },
+            { "label": "DOI ↗", "url": "https://doi.org/10.48550/arXiv.2608.10423" }
+          ],
+          "image": "assets/teasers/amulet-2026.jpg",
+          "imageAlt": "Teaser figure: Amulet frame extrapolation results at t+0, t+3 and t+9 with error maps against DLSS 4.5 and MobFGSR"
+        },
+        {
+          "year": "2024",
+          "title": "ChoreoVis: Planning and Assessing Formations in Dance Choreographies",
+          "authors": "Samuel Beck, Nina Doerr, Kuno Kurzhals, Alexander Riedlinger, **Fabian Schmierer**, Michael Sedlmair, Steffen Koch",
+          "venue": "*Computer Graphics Forum*, 43(3), e15104",
+          "tags": ["Journal", "Dance", { "text": "▶ Try it online", "highlight": true }],
+          "links": [
+            { "label": "DOI ↗", "url": "https://doi.org/10.1111/cgf.15104" },
+            { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2404.04100" },
+            { "label": "Try the tool online ↗", "url": "https://botafigure.web.app/" }
+          ],
+          "image": "assets/teasers/choreovis-2024.jpg",
+          "imageAlt": "Teaser figure: planned formation, dance performance video, performed formation and deviation timeline in ChoreoVis"
+        },
+        {
+          "year": "2023",
+          "title": "Visual Planning and Analysis of Latin Formation Dance Patterns",
+          "authors": "Samuel Beck, Nina Doerr, **Fabian Schmierer**, Michael Sedlmair, Steffen Koch",
+          "venue": "EuroVis 2023 – Posters (Eurographics Conference on Visualization)",
+          "tags": ["Poster", "Dance"],
+          "links": [
+            { "label": "DOI ↗", "url": "https://doi.org/10.2312/evp.20231076" },
+            { "label": "PDF ↗", "url": "https://visvar.github.io/assets/pdf/beck2023visual.pdf" }
+          ],
+          "image": "assets/teasers/eurovis2023-poster.jpg",
+          "imageAlt": "Teaser figure: floor view, transition view, 3D view, heatmap and timeline of the Latin formation dance prototype"
+        }
+      ],
+      "footnote": "Full, up-to-date list on [Google Scholar](link:scholar)."
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "items": [
+        {
+          "date": "Apr 2023 – Apr 2025",
+          "title": "M.Sc. Computer Science",
+          "subtitle": "University of Stuttgart · Grade 1.0",
+          "text": "Master's thesis: *Amulet – Frame extrapolation using tiled layered caches*",
+          "tags": ["🏆 Rul Gunzenhäuser Prize"]
+        },
+        {
+          "date": "Oct 2019 – Mar 2023",
+          "title": "B.Sc. Computer Science",
+          "subtitle": "University of Stuttgart · Grade 1.6",
+          "text": "Bachelor's thesis: *Visual support for planning image development in Latin formation choreographies* (German: *Visuelle Unterstützung bei der Planung der Bildentwicklung in Lateinformationschoreografien*)"
+        },
+        {
+          "date": "2018",
+          "title": "Abitur",
+          "subtitle": "Gymnasium Friedrich II · Grade 1.0",
+          "tags": [
+            "🏆 Prize for Latin, Stiftung für Humanismus",
+            "🏆 Prize of the German Physical Society",
+            "🏆 Prize of the German Mathematical Society",
+            "🏆 Zukunftspreis, Bosch Automotive Steering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "items": [
+        {
+          "date": "Feb 2026 – today",
+          "title": "Doctoral Researcher",
+          "subtitle": "Visualization Research Center (VISUS), University of Stuttgart",
+          "text": "PhD in computer graphics with a focus on real-time rendering. Teaching:",
+          "bullets": [
+            "**Computer Graphics** (Bachelor): organizing and holding exercises, giving lectures and running exercise sessions",
+            "**Real-Time Graphics** (Master): organizing and holding exercises, giving lectures and running exercise sessions"
+          ]
+        },
+        {
+          "date": "May 2023 – Feb 2026",
+          "title": "Student Research Assistant",
+          "subtitle": "Institute for Visualization and Interactive Systems, University of Stuttgart",
+          "bullets": [
+            "Interactive information visualization tool for the sports domain (React, TypeScript, Three.js)",
+            "Comparison of traditional VR input and motion capturing (Unity, Vicon)",
+            "ChoreoVis: planning and assessing formations in dance choreographies"
+          ]
+        },
+        {
+          "date": "Oct 2020 – 2025",
+          "title": "Student Teaching Assistant",
+          "subtitle": "University of Stuttgart",
+          "bullets": [
+            "**Real-Time Graphics** (2025): *Exercise Lead* (German: *Übungsleitung*). Organized the course, created new teaching material and held all exercise sessions",
+            "**Human-Computer Interaction** (2022–2024, summer terms): supervised exercise groups of up to 30 students, graded assignments",
+            "**Data Structures and Algorithms** (2021–2022, summer terms): exercise groups of up to 20, grading, supplementary lecture material, exam preparation",
+            "**Programming and Software Development** (2020–2023, winter terms): exercise groups of up to 15, grading",
+            "**Technical Foundations of Computer Science** (2020–2022, winter terms): exercise groups of up to 25, grading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "name": "Fabian Schmierer, M.Sc.",
+      "address": [
+        "Visualization Research Center (VISUS)",
+        "University of Stuttgart",
+        "Allmandring 19, 70569 Stuttgart, Germany",
+        "Room 01.031"
+      ],
+      "links": ["linkedin", "scholar", "visus"]
+    }
+  ]
+}

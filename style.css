@@ -60,6 +60,15 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   display: block; transition: background .2s;
 }
 .nav li a:hover { background: var(--accent-soft); text-decoration: none; }
+.nav-tools { display: flex; align-items: center; gap: 8px; }
+.nav ul + .nav-tools { margin-left: 0; }
+.lang { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 2px; background: var(--surface); }
+.lang button {
+  border: 0; background: transparent; color: var(--muted); cursor: pointer;
+  font: inherit; font-size: .78rem; font-weight: 700; letter-spacing: .04em;
+  padding: 5px 11px; border-radius: 999px; transition: background .2s, color .2s;
+}
+.lang button[aria-pressed="true"] { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; }
 .icon-btn {
   border: 1px solid var(--border); background: var(--surface); color: var(--text);
   width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1rem;
@@ -73,6 +82,7 @@ h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); line-height: 1.15; margin: 16px 0; l
 h2 { margin: 0 0 22px; font-size: 1rem; }
 h3 { margin: 10px 0 6px; font-size: 1.1rem; line-height: 1.35; }
 p { margin: 0 0 12px; }
+code { background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; }
 .grad {
   background: linear-gradient(120deg, var(--accent), var(--accent-2));
   -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -157,6 +167,7 @@ footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 36
   .photo-placeholder, .hero-photo img { width: 150px; height: 150px; font-size: 2.8rem; }
   .nav ul { display: none; }
   .nav { justify-content: space-between; }
+  .nav-tools { margin-left: auto; }
   .pub, .tl { grid-template-columns: 1fr; gap: 4px; }
   .pub-thumb { float: none; width: 100%; max-width: 100%; margin: 4px 0 12px; }
 }
