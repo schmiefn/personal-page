@@ -17,10 +17,13 @@ Structure of `en.json` / `de.json`:
   - `type: "text"` → `paragraphs`
   - `type: "publications"` → `items` (`year`, `title`, `authors`, optional `note`, `venue`, `tags`, `links`, `image`, `imageAlt`) and optional `footnote`
   - `type: "timeline"` → `items` (`date`, `title`, `subtitle`, `text`, `bullets`, `tags`)
+  - `type: "news"` → `items` (`date`, `text`), newest first
+  - `type: "skills"` → `groups` (`title`, `tags`)
   - `type: "contact"` → `name`, `address` (lines), `links`
 
 Inline formatting in text fields: `**bold**`, `*italic*`, `[text](https://…)`; `[text](link:scholar)` uses a URL from `site.json`. A tag can be a string or `{ "text": "…", "highlight": true }`.
 
+**Add a news item:** add an object at the top of the `news` → `items` list in both files.
 **Add a publication:** copy one object in the `publications` → `items` list, in both `en.json` and `de.json`, and put the teaser image in `assets/teasers/`.
 **Add a link:** add it to `content/site.json` under `links`, its label under `ui.linkLabels` in both language files, and its key to `hero.links` / the contact `links`.
 Keep the JSON valid (commas, double quotes); check with https://jsonlint.com if the page shows an error.

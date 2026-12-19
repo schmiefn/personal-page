@@ -15,10 +15,22 @@
   "hero": {
     "badge": "Doktorand · Computergrafik",
     "intro": "Ich arbeite am **Visualisierungsinstitut (VISUS)** der **Universität Stuttgart**, in der Abteilung Visual Computing. Ich promoviere im Bereich **Computergrafik** mit Schwerpunkt **Echtzeit-Rendering**.",
-    "links": ["scholar", "linkedin", "visus"],
+    "links": [
+      "scholar",
+      "linkedin",
+      "visus"
+    ],
     "buttons": [
-      { "label": "Publikationen ansehen", "target": "#publications", "style": "primary" },
-      { "label": "Kontakt aufnehmen", "target": "#contact", "style": "ghost" }
+      {
+        "label": "Publikationen ansehen",
+        "target": "#publications",
+        "style": "primary"
+      },
+      {
+        "label": "Kontakt aufnehmen",
+        "target": "#contact",
+        "style": "ghost"
+      }
     ],
     "photoAlt": "Porträt von Fabian Schmierer"
   },
@@ -33,6 +45,30 @@
       ]
     },
     {
+      "id": "news",
+      "type": "news",
+      "title": "Neuigkeiten",
+      "nav": "News",
+      "items": [
+        {
+          "date": "Aug. 2026",
+          "text": "Unser Paper **Amulet: Frame Extrapolation Through Sparse Layered Scene Representation and Adaptive Shading** ist auf [arXiv](https://arxiv.org/abs/2608.10423) verfügbar."
+        },
+        {
+          "date": "Feb. 2026",
+          "text": "Start als Doktorand am VISUS der Universität Stuttgart."
+        },
+        {
+          "date": "2025",
+          "text": "Master in Informatik mit Note 1,0 abgeschlossen und den **Rul-Gunzenhäuser-Preis** für meine Masterarbeit erhalten."
+        },
+        {
+          "date": "Juni 2024",
+          "text": "**ChoreoVis** ist in *Computer Graphics Forum* erschienen. Das Tool kann [online ausprobiert](https://botafigure.web.app/) werden."
+        }
+      ]
+    },
+    {
       "id": "publications",
       "type": "publications",
       "title": "Publikationen",
@@ -42,10 +78,20 @@
           "title": "Amulet: Frame Extrapolation Through Sparse Layered Scene Representation and Adaptive Shading",
           "authors": "Sebastian Künzel∗, **Fabian Schmierer∗**, Sergej Geringer, Guido Reina, Daniel Weiskopf, Dieter Schmalstieg",
           "note": "∗ Geteilte Erstautorenschaft, gleichberechtigter Beitrag",
-          "tags": ["arXiv", "cs.GR", "Frame-Generierung"],
+          "tags": [
+            "arXiv",
+            "cs.GR",
+            "Frame-Generierung"
+          ],
           "links": [
-            { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2608.10423" },
-            { "label": "DOI ↗", "url": "https://doi.org/10.48550/arXiv.2608.10423" }
+            {
+              "label": "arXiv ↗",
+              "url": "https://arxiv.org/abs/2608.10423"
+            },
+            {
+              "label": "DOI ↗",
+              "url": "https://doi.org/10.48550/arXiv.2608.10423"
+            }
           ],
           "image": "assets/teasers/amulet-2026.jpg",
           "imageAlt": "Teaser-Abbildung: Amulet-Frame-Extrapolation zu den Zeitpunkten t+0, t+3 und t+9 mit Fehlerkarten im Vergleich zu DLSS 4.5 und MobFGSR"
@@ -55,11 +101,27 @@
           "title": "ChoreoVis: Planning and Assessing Formations in Dance Choreographies",
           "authors": "Samuel Beck, Nina Doerr, Kuno Kurzhals, Alexander Riedlinger, **Fabian Schmierer**, Michael Sedlmair, Steffen Koch",
           "venue": "*Computer Graphics Forum*, 43(3), e15104",
-          "tags": ["Journal", "Tanz", { "text": "▶ Online ausprobieren", "highlight": true }],
+          "tags": [
+            "Journal",
+            "Tanz",
+            {
+              "text": "▶ Online ausprobieren",
+              "highlight": true
+            }
+          ],
           "links": [
-            { "label": "DOI ↗", "url": "https://doi.org/10.1111/cgf.15104" },
-            { "label": "arXiv ↗", "url": "https://arxiv.org/abs/2404.04100" },
-            { "label": "Tool online ausprobieren ↗", "url": "https://botafigure.web.app/" }
+            {
+              "label": "DOI ↗",
+              "url": "https://doi.org/10.1111/cgf.15104"
+            },
+            {
+              "label": "arXiv ↗",
+              "url": "https://arxiv.org/abs/2404.04100"
+            },
+            {
+              "label": "Tool online ausprobieren ↗",
+              "url": "https://botafigure.web.app/"
+            }
           ],
           "image": "assets/teasers/choreovis-2024.jpg",
           "imageAlt": "Teaser-Abbildung: geplante Formation, Tanzvideo, tatsächliche Formation und Abweichungs-Zeitleiste in ChoreoVis"
@@ -69,10 +131,19 @@
           "title": "Visual Planning and Analysis of Latin Formation Dance Patterns",
           "authors": "Samuel Beck, Nina Doerr, **Fabian Schmierer**, Michael Sedlmair, Steffen Koch",
           "venue": "EuroVis 2023 – Posters (Eurographics Conference on Visualization)",
-          "tags": ["Poster", "Tanz"],
+          "tags": [
+            "Poster",
+            "Tanz"
+          ],
           "links": [
-            { "label": "DOI ↗", "url": "https://doi.org/10.2312/evp.20231076" },
-            { "label": "PDF ↗", "url": "https://visvar.github.io/assets/pdf/beck2023visual.pdf" }
+            {
+              "label": "DOI ↗",
+              "url": "https://doi.org/10.2312/evp.20231076"
+            },
+            {
+              "label": "PDF ↗",
+              "url": "https://visvar.github.io/assets/pdf/beck2023visual.pdf"
+            }
           ],
           "image": "assets/teasers/eurovis2023-poster.jpg",
           "imageAlt": "Teaser-Abbildung: Tanzflächen-, Übergangs-, 3D- und Heatmap-Ansicht sowie Zeitleiste des Prototyps für Lateinformationstanz"
@@ -90,7 +161,9 @@
           "title": "M.Sc. Informatik",
           "subtitle": "Universität Stuttgart · Note 1,0",
           "text": "Masterarbeit: *Amulet – Frame extrapolation using tiled layered caches*",
-          "tags": ["🏆 Rul-Gunzenhäuser-Preis"]
+          "tags": [
+            "🏆 Rul-Gunzenhäuser-Preis"
+          ]
         },
         {
           "date": "Okt. 2019 – März 2023",
@@ -121,11 +194,7 @@
           "date": "Feb. 2026 – heute",
           "title": "Doktorand",
           "subtitle": "Visualisierungsinstitut (VISUS), Universität Stuttgart",
-          "text": "Promotion in Computergrafik mit Schwerpunkt Echtzeit-Rendering. Lehre:",
-          "bullets": [
-            "**Computergrafik** (Bachelor): Organisation und Durchführung der Übungen, Halten von Vorlesungen und Leitung von Übungsterminen",
-            "**Real-Time Graphics** (Master): Organisation und Durchführung der Übungen, Halten von Vorlesungen und Leitung von Übungsterminen"
-          ]
+          "text": "Promotion in Computergrafik mit Schwerpunkt Echtzeit-Rendering. Lehre im Bachelor-Kurs Computergrafik und im Master-Kurs Real-Time Graphics (siehe [Lehre](#teaching))."
         },
         {
           "date": "Mai 2023 – Feb. 2026",
@@ -141,12 +210,83 @@
           "date": "Okt. 2020 – 2025",
           "title": "Tutor (studentische Hilfskraft in der Lehre)",
           "subtitle": "Universität Stuttgart",
-          "bullets": [
-            "**Real-Time Graphics** (2025): *Übungsleitung* (englisch: *Exercise Lead*). Organisation der Veranstaltung, Erstellung neuer Lehrmaterialien und Durchführung aller Übungstermine",
-            "**Mensch-Computer-Interaktion** (2022–2024, Sommersemester): Betreuung von Übungsgruppen mit bis zu 30 Studierenden, Korrektur von Abgaben",
-            "**Datenstrukturen und Algorithmen** (2021–2022, Sommersemester): Übungsgruppen mit bis zu 20 Studierenden, Korrektur, ergänzende Vorlesungsmaterialien, Klausurvorbereitung",
-            "**Programmierung und Softwareentwicklung** (2020–2023, Wintersemester): Übungsgruppen mit bis zu 15 Studierenden, Korrektur",
-            "**Technische Grundlagen der Informatik** (2020–2022, Wintersemester): Übungsgruppen mit bis zu 25 Studierenden, Korrektur"
+          "text": "Tutor für mehrere Informatik-Veranstaltungen (siehe [Lehre](#teaching))."
+        }
+      ]
+    },
+    {
+      "id": "teaching",
+      "type": "timeline",
+      "title": "Lehre",
+      "items": [
+        {
+          "date": "2026 – heute",
+          "title": "Computergrafik",
+          "subtitle": "Bachelor · Doktorand, Universität Stuttgart",
+          "text": "Organisation und Durchführung der Übungen, Halten von Vorlesungen und Leitung von Übungsterminen."
+        },
+        {
+          "date": "2025 – heute",
+          "title": "Real-Time Graphics",
+          "subtitle": "Master · Übungsleitung (englisch: *Exercise Lead*) 2025, Doktorand seit 2026",
+          "text": "Organisation der Veranstaltung, Erstellung neuer Lehrmaterialien, Durchführung aller Übungstermine und Halten von Vorlesungen."
+        },
+        {
+          "date": "2022 – 2024",
+          "title": "Mensch-Computer-Interaktion",
+          "subtitle": "Tutor · Sommersemester",
+          "text": "Betreuung von Übungsgruppen mit bis zu 30 Studierenden und Korrektur von Abgaben."
+        },
+        {
+          "date": "2021 – 2022",
+          "title": "Datenstrukturen und Algorithmen",
+          "subtitle": "Tutor · Sommersemester",
+          "text": "Übungsgruppen mit bis zu 20 Studierenden, Korrektur, ergänzende Vorlesungsmaterialien und Klausurvorbereitung."
+        },
+        {
+          "date": "2020 – 2023",
+          "title": "Programmierung und Softwareentwicklung",
+          "subtitle": "Tutor · Wintersemester",
+          "text": "Übungsgruppen mit bis zu 15 Studierenden und Korrektur."
+        },
+        {
+          "date": "2020 – 2022",
+          "title": "Technische Grundlagen der Informatik",
+          "subtitle": "Tutor · Wintersemester",
+          "text": "Übungsgruppen mit bis zu 25 Studierenden und Korrektur."
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "type": "skills",
+      "title": "Kenntnisse",
+      "groups": [
+        {
+          "title": "Forschungsthemen",
+          "tags": [
+            "Echtzeit-Rendering",
+            "Frame-Generierung",
+            "Remote Rendering",
+            "Globale Beleuchtung",
+            "Level of Detail",
+            "Informationsvisualisierung"
+          ]
+        },
+        {
+          "title": "Programmierung & Web",
+          "tags": [
+            "TypeScript",
+            "React",
+            "Three.js"
+          ]
+        },
+        {
+          "title": "Werkzeuge & Hardware",
+          "tags": [
+            "Unity",
+            "Vicon Motion Capture",
+            "VR-Eingabe"
           ]
         }
       ]
@@ -162,7 +302,11 @@
         "Allmandring 19, 70569 Stuttgart",
         "Raum 01.031"
       ],
-      "links": ["linkedin", "scholar", "visus"]
+      "links": [
+        "linkedin",
+        "scholar",
+        "visus"
+      ]
     }
   ]
 }

@@ -98,6 +98,18 @@
       }).join('') + '</ol>';
     },
 
+    news: function (s) {
+      return '<ul class="news card">' + (s.items || []).map(function (n) {
+        return '<li><span class="pill pill-sm news-date">' + esc(n.date) + '</span><p>' + md(n.text) + '</p></li>';
+      }).join('') + '</ul>';
+    },
+
+    skills: function (s) {
+      return '<div class="grid">' + (s.groups || []).map(function (g) {
+        return '<article class="card"><h3>' + esc(g.title) + '</h3>' + pills(g.tags, false) + '</article>';
+      }).join('') + '</div>';
+    },
+
     contact: function (s, c) {
       return '<div class="card contact"><div><h3>' + esc(s.name || '') + '</h3><p>' +
         (s.address || []).map(esc).join('<br>') + '</p></div>' +
